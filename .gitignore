@@ -1,0 +1,14 @@
+# Entorno Virtual
+venv/
+.venv/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+
+# Archivos de Keras/TensorFlow
+.keras/
+
+# Logs y Colab
+*.log
+*.json
